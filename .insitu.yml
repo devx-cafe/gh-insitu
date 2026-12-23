@@ -92,6 +92,7 @@ waves:
     checks:
       - "fix-markdown"
       - "fix-prettier"
+      - "cspell"
 
   - id: "post-create"
     name: "Dev Container Post Create"

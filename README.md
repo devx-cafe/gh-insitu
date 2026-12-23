@@ -6,6 +6,8 @@
 
 **InSitu** brings parity between local development and CI by letting you define checks once in `.insitu.yml` and run them identically on your machine and inside GitHub Actions workflows.
 
+See the [getting started guide](docs/content/concept/concept.md) and [command manual](docs/content/commands/).
+
 [![Latest release](https://img.shields.io/github/v/release/devx-cafe/gh-insitu)](https://github.com/devx-cafe/gh-insitu/releases/latest)
 [![Release workflow](https://github.com/devx-cafe/gh-insitu/actions/workflows/release.yml/badge.svg)](https://github.com/devx-cafe/gh-insitu/actions/workflows/release.yml)
 
@@ -235,3 +237,4 @@ See the [Releases page](https://github.com/devx-cafe/gh-insitu/releases) for all
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development guidelines, testing practices, and how to set up the local development environment.
+The [original design proposal](docs/insitu-design.md) is kept for historical context.

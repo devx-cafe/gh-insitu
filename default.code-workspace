@@ -3,6 +3,9 @@
     {
       "path": ".",
     },
+    {
+      "path": "../../hosthome/GitHub/mindovermachine-dev/how-we-work",
+    },
   ],
   "settings": {},
 }

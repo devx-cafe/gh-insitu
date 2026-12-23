@@ -1,4 +1,7 @@
 {
+  "image": "mcr.microsoft.com/devcontainers/base:noble",
+  "name": "Ubuntu",
+  "postCreateCommand": "gh ext install devx-cafe/gh-insitu && gh insitu run post-create",
   "customizations": {
     "vscode": {
       "extensions": [
@@ -7,26 +10,26 @@
         "streetsidesoftware.code-spell-checker",
         "streetsidesoftware.code-spell-checker-danish",
         "mhutchie.git-graph",
-        "mk12.better-git-line-blame",
-        "GitHub.copilot-chat"
+        "mk12.better-git-line-blame"
       ]
     }
   },
   "features": {
-    "ghcr.io/devcontainers/features/node:2.1.1": {
+    "ghcr.io/devcontainers/features/node:2.1.2": {
       "version": "lts",
       "nodeGypDependencies": "false",
       "installYarn": "false"
     },
-    "ghcr.io/devcontainers/features/common-utils:2": {},
+    "ghcr.io/devcontainers/features/common-utils:2.7.2": {},
     "ghcr.io/devcontainers/features/github-cli:1": {},
-    "ghcr.io/devcontainers/features/go:1": {},
-    "ghcr.io/devcontainers/features/python:1": {}
+    "ghcr.io/devcontainers/features/go:1.4.1": {},
+    "ghcr.io/devcontainers/features/python:1.8.2": {}
   },
-  "image": "mcr.microsoft.com/devcontainers/base:noble",
-  "name": "Ubuntu",
-  "postCreateCommand": "gh ext install devx-cafe/gh-insitu && gh insitu run post-create",
+  "mounts": ["source=${localEnv:HOME},target=/hosthome,type=bind,consistency=cached"],
   "remoteEnv": {
-    "GH_TOKEN": "${localEnv:GH_TOKEN}"
+    "GH_TOKEN": "${localEnv:GH_TOKEN}",
+    "GPG_PRIVATE_KEY": "${localEnv:GPG_PRIVATE_KEY}",
+    "GPG_KEY_ID": "${localEnv:GPG_KEY_ID}",
+    "GPG_PASSPHRASE": "${localEnv:GPG_PASSPHRASE}"
   }
 }

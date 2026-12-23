@@ -8,11 +8,10 @@ Thank you for your interest in contributing to gh-insitu! This document provides
 
 ### Required Reading
 
-For comprehensive development guidelines, please read the following RAG (Retrieval-Augmented Generation) files:
+For development guidelines and project background, see:
 
-- [`.github/copilot-instructions.md`](.github/copilot-instructions.md) - Project overview and code standards
-- [`.github/instructions/go-standards.instructions.md`](.github/instructions/go-standards.instructions.md) - Detailed Go development standards
-- [`.github/instructions/insitu-idea.instructions.md`](.github/instructions/insitu-idea.instructions.md) - InSitu design document
+- [`AGENTS.md`](AGENTS.md) - Project conventions and agent instructions
+- [`docs/insitu-design.md`](docs/insitu-design.md) - Historical InSitu design proposal
 
 These files contain essential information about:
 
@@ -67,7 +66,7 @@ These files contain essential information about:
    ```
 
 2. **Make Your Changes**
-   - Follow the coding standards (see RAG files)
+   - Follow the coding standards in `AGENTS.md`
    - Write or update tests for your changes
    - Update documentation as needed
 
@@ -142,13 +141,11 @@ These files contain essential information about:
 ├── .insitu.yml               # Self-hosting configuration
 ├── Makefile                  # Build automation
 ├── .golangci.yml             # Linter configuration (golangci-lint v2)
+├── AGENTS.md                 # Shared agent instructions
+├── CLAUDE.md                 # Symlink to AGENTS.md
 ├── .githooks/                # Git hooks
 │   └── pre-commit            # Pre-commit checks
-└── .github/                  # GitHub configuration
-    ├── copilot-instructions.md
-    └── instructions/
-        ├── go-standards.instructions.md
-        └── insitu-idea.instructions.md
+└── .github/                  # GitHub configuration and workflows
 ```
 
 ## The insitu.yml Configuration
@@ -313,7 +310,7 @@ make build
 
 ## Getting Help
 
-- Check the [RAG files](.github/copilot-instructions.md) first
+- Check [AGENTS.md](AGENTS.md) first
 - Look at existing code for examples
 - Review closed pull requests for similar changes
 - Open an issue if you have questions
