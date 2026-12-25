@@ -15,6 +15,7 @@
     "!temp/**", // Exclude temp directory
     "!.bundle/**", // Exclude .bundle (ruby)
     "!vendor/**", // Exclude vendor (ruby)
+    "!.issues/**", // Exclude distribution directory
   ],
   "config": {
     "MD033": false, // Allow inline HTML
